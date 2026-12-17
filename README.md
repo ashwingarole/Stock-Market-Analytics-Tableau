@@ -5,7 +5,6 @@ An interactive **Tableau** dashboard analyzing stock market performance, order e
 ## Dashboard Preview
 ![Executive Overview Dashboard](Executive_Overview_Dashboard.png)
 
-*(Optional: Add your Tableau Public link here if published)*
 
 ## Key KPIs Tracked
 - **Companies Tracked:** 8 (4 NSE, 4 NASDAQ)
